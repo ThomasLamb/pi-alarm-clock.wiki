@@ -69,5 +69,10 @@ app = Flask(__name__)
 def hello():
     return "Hello World!"
 ```
-
+Then restart web services:
+```
+service nginx restart
+service uwsgi restart
+```
+And finally browse to your web server on a web browser and (fingers crossed) it works! You should see a simple "Hello World!" message.
 
