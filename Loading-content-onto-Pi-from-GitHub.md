@@ -1,3 +1,6 @@
+* [Initial setup](#initial-setup)
+* [Getting recent changes](#getting-recent-changes)
+
 # Initial Setup
 1. Grab the repository clone URL from GitHub
 2. then SSH into Pi
